@@ -6,6 +6,7 @@
 
 **Description:**
 This script sets up your cluster to run an instance of Skyfire and runs the Skyfire Testing Suite. 
+
 Script's Algorithm:
 1. Logs into your cluster
 2. Installs a Synopsys Operator
