@@ -9,7 +9,7 @@ This script sets up your cluster to run an instance of Skyfire and runs the Skyf
 
 Script's Algorithm:
 1. Logs into your cluster
-2. Installs a Synopsys Operator
+2. Installs a new Synopsys Operator
 3. Installs an OpsSight and points it to a Hub Host (OpsSight contains an instance of Skyfire)
 4. Tells Skyfire to run its test suite
 5. Returns the Summary of the Skyfire Testing Suite results
